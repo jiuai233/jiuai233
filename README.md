@@ -2,6 +2,13 @@
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="cards/signature-dark.svg">
+    <img src="cards/signature-light.svg" width="220" alt="jiuai. handwritten signature">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="cards/hero-dark.svg">
     <img src="cards/hero-light.svg" width="900" alt="Jiuai233 · ONE-MAN LIVE 招牌、拍立得与 Demo 磁带">
   </picture>
