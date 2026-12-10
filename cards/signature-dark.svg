@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 96" width="260" height="96" role="img" aria-label="jiuai. handwritten signature">
+  <title>jiuai.</title>
+  <style>
+    :root {
+      --ink: #f1edf8;
+      --accent: #9fbffc;
+      --ring: rgba(159, 191, 252, 0.5);
+    }
+
+    .sig-wrap {
+      transform-box: fill-box;
+      transform-origin: 50% 62%;
+      animation: sig-bounce 5.4s cubic-bezier(0.34, 1.56, 0.64, 1) infinite;
+    }
+
+    .sig-stroke {
+      fill: none;
+      stroke: var(--ink);
+      stroke-width: 2.35;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 172;
+      stroke-dashoffset: 172;
+      opacity: 0;
+      animation: sig-draw 5.4s cubic-bezier(0.35, 0.05, 0.25, 1) infinite;
+    }
+
+    .sig-dot {
+      fill: var(--ink);
+      transform-box: fill-box;
+      transform-origin: center;
+      opacity: 0;
+    }
+    .dot-1 { animation: dot-pop-1 5.4s cubic-bezier(0.34, 1.56, 0.64, 1) infinite; }
+    .dot-2 { animation: dot-pop-2 5.4s cubic-bezier(0.34, 1.56, 0.64, 1) infinite; }
+    .dot-3 { animation: dot-pop-3 5.4s cubic-bezier(0.34, 1.56, 0.64, 1) infinite; }
+    .dot-end {
+      fill: var(--accent);
+      animation: dot-pop-end 5.4s cubic-bezier(0.34, 1.56, 0.64, 1) infinite;
+    }
+
+    .dot-ring {
+      fill: none;
+      stroke: var(--ring);
+      stroke-width: 1.4;
+      transform-box: fill-box;
+      transform-origin: center;
+      opacity: 0;
+      animation: ring-pulse 5.4s ease-out infinite;
+    }
+
+    @keyframes sig-draw {
+      0%, 2% {
+        stroke-dashoffset: 172;
+        opacity: 0;
+      }
+      3% {
+        stroke-dashoffset: 172;
+        opacity: 1;
+      }
+      34% {
+        stroke-dashoffset: 0;
+        opacity: 1;
+      }
+      86% {
+        stroke-dashoffset: 0;
+        opacity: 1;
+      }
+      94%, 100% {
+        stroke-dashoffset: 0;
+        opacity: 0;
+      }
+    }
+
+    @keyframes sig-bounce {
+      0%, 35% {
+        transform: translateY(0px) scale(1, 1);
+      }
+      39% {
+        transform: translateY(2.2px) scale(1.045, 0.935);
+      }
+      44% {
+        transform: translateY(-5.5px) scale(0.975, 1.055) rotate(-0.8deg);
+      }
+      49% {
+        transform: translateY(1.2px) scale(1.015, 0.985) rotate(0.3deg);
+      }
+      53%, 100% {
+        transform: translateY(0px) scale(1, 1) rotate(0deg);
+      }
+    }
+
+    @keyframes dot-pop-1 {
+      0%, 27% { opacity: 0; transform: translateY(-6px) scale(0); }
+      32%     { opacity: 1; transform: translateY(1.2px) scale(1.3, 0.78); }
+      36%     { opacity: 1; transform: translateY(-1.6px) scale(0.92, 1.1); }
+      40%, 86%{ opacity: 1; transform: translateY(0) scale(1); }
+      94%, 100%{ opacity: 0; transform: translateY(0) scale(0.8); }
+    }
+    @keyframes dot-pop-2 {
+      0%, 29% { opacity: 0; transform: translateY(-6px) scale(0); }
+      34%     { opacity: 1; transform: translateY(1.2px) scale(1.3, 0.78); }
+      38%     { opacity: 1; transform: translateY(-1.6px) scale(0.92, 1.1); }
+      42%, 86%{ opacity: 1; transform: translateY(0) scale(1); }
+      94%, 100%{ opacity: 0; transform: translateY(0) scale(0.8); }
+    }
+    @keyframes dot-pop-3 {
+      0%, 31% { opacity: 0; transform: translateY(-6px) scale(0); }
+      36%     { opacity: 1; transform: translateY(1.2px) scale(1.3, 0.78); }
+      40%     { opacity: 1; transform: translateY(-1.6px) scale(0.92, 1.1); }
+      44%, 86%{ opacity: 1; transform: translateY(0) scale(1); }
+      94%, 100%{ opacity: 0; transform: translateY(0) scale(0.8); }
+    }
+    @keyframes dot-pop-end {
+      0%, 34% { opacity: 0; transform: translateY(-9px) scale(0); }
+      39%     { opacity: 1; transform: translateY(1.5px) scale(1.42, 0.72); }
+      44%     { opacity: 1; transform: translateY(-3.5px) scale(0.9, 1.15); }
+      49%, 86%{ opacity: 1; transform: translateY(0) scale(1); }
+      94%, 100%{ opacity: 0; transform: translateY(0) scale(0.8); }
+    }
+    @keyframes ring-pulse {
+      0%, 37% { opacity: 0; transform: scale(0.4); }
+      41%     { opacity: 0.9; transform: scale(1.1); }
+      52%, 100%{ opacity: 0; transform: scale(2.4); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .sig-wrap, .sig-stroke, .sig-dot, .dot-ring {
+        animation: none !important;
+      }
+      .sig-stroke { stroke-dashoffset: 0; opacity: 1; }
+      .sig-dot { opacity: 1; }
+      .dot-ring { opacity: 0; }
+    }
+  </style>
+
+  <g class="sig-wrap">
+    <g transform="translate(26, 12) scale(2.25)">
+      <path class="sig-stroke" d="M14 14 C14 23, 12 29, 7 30 C4 30, 5 25, 11 22 C16 19, 20 15, 22 13 C22 17, 21 21, 24 21 C27 21, 29 17, 31 14 C30 18, 30 21, 33 21 C36 21, 38 17, 39 14 C39 18, 40 21, 43 21 C46 21, 49 17, 52 14 C55 12, 58 14, 57 18 C56 21, 52 22, 50 20 C48 18, 51 14, 55 15 C58 16, 58 20, 61 21 C64 21, 67 17, 69 14 C68 18, 69 21, 73 21 C76 21, 78 18, 79 16" />
+      <circle class="sig-dot dot-1" cx="15.5" cy="8.5" r="1.8" />
+      <circle class="sig-dot dot-2" cx="23.5" cy="8.5" r="1.7" />
+      <circle class="sig-dot dot-3" cx="70.5" cy="8.5" r="1.7" />
+      <circle class="dot-ring" cx="84.5" cy="20.5" r="3.4" />
+      <circle class="sig-dot dot-end" cx="84.5" cy="20.5" r="2.25" />
+    </g>
+  </g>
+</svg>
